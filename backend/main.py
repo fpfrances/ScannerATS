@@ -34,7 +34,7 @@ CORS(app, origins=ALLOWED_ORIGINS)
 logging.basicConfig(level=logging.INFO)
 
 # Create the client once so warm requests don't rebuild it.
-llm = OpenAI(model="gpt-3.5-turbo", api_key=API_KEY, temperature=0) if API_KEY else None
+llm = OpenAI(model="gpt-5.4-mini", api_key=API_KEY, temperature=0) if API_KEY else None
 
 
 class SkillExtractionError(Exception):
